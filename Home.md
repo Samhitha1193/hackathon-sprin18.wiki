@@ -17,9 +17,9 @@ Welcome to the hackathon-spring18 wiki!
 
 * INTRODUCTION
 
-* TOOLS USED
+* ANALYTICAL TOOL USED
 
-* INTRODUCTION TO  TABLEAU
+* INTRODUCTION TO TABLEAU
 
 * ANALYSIS AND PREDICTIONS
 
@@ -35,7 +35,7 @@ Request logs area record of the requests that the server has processed.
 There is only entry per request received,and commonly in the standard NCSA format.
 We can use tools like webalizer to analyze them conveniently.
 
-                                           TOOLS USED
+                                         ANALYTICAL TOOL USED
 
 TABLEAU
 
@@ -64,7 +64,7 @@ PREDICTIONS:Distributing the data on different servers so that load balancing is
 When multiple users work on same method,there is possibility of radio jamming.
 Hence appropriate measures should be taken.
 
-                                        VISUALIZATION 3 - RECORDS/RESPONSE
+                                  VISUALIZATION 3 - RECORDS/RESPONSE
 
 ![](https://github.com/Samhitha1193/hackathon-sprin18/blob/master/documentation/Screen%20Shot%202018-04-14%20at%206.58.21%20PM.png)
 
@@ -85,4 +85,9 @@ PREDICTIONS:
 ANALYSIS:
 PREDICTIONS:
 
+                           VISUALIZATION 6 - BYTES/METHOD
 
+![](https://github.com/Samhitha1193/hackathon-sprin18/blob/master/documentation/Screen%20Shot%202018-04-15%20at%206.46.50%20PM.png)
+
+ANALYSIS:
+PREDICTIONS:
