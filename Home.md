@@ -46,6 +46,14 @@ TABLEAU
 Tableau Software is an American computer software company headquartered in Seattle, WA, USA. It generates interactive data visualization products which focused on BI.By using tableau we can generate graphs which represents the data of the particular system.
 
                                         PROCEDURE
+* Install Tableau on your local machine
+* Select the dataset need to be used. Here we're using the text file which was converted from the tsv file given.
+* Open Tableau Desktop
+* Click on Connect -> text file and select the text file for which you want to develop the visualization.
+* Tableau connects to the dataset and creates a preview
+* Click on the Go to Worksheet on the bottom left to create the graphs needed.
+
+
                                        ANALYSIS AND PREDICTIONS
 
                                      VISUALIZATION 1 - URL/RECORDS
