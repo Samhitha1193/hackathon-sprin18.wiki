@@ -21,6 +21,8 @@ Welcome to the hackathon-spring18 wiki!
 
 * INTRODUCTION TO TABLEAU
 
+* PROCEDURE
+
 * ANALYSIS AND PREDICTIONS
 
 * CONCLUSION
@@ -43,6 +45,7 @@ TABLEAU
                                       INTRODUCTION TO TABLEAU
 Tableau Software is an American computer software company headquartered in Seattle, WA, USA. It generates interactive data visualization products which focused on BI.By using tableau we can generate graphs which represents the data of the particular system.
 
+                                        PROCEDURE
                                        ANALYSIS AND PREDICTIONS
 
                                      VISUALIZATION 1 - URL/RECORDS
