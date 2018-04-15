@@ -3,13 +3,13 @@ Welcome to the hackathon-sprin18 wiki!
 
 NAMES                                                   UMKC MAIL
 
-SAMHITHA TUMMANAPALLI                                   
+SAMHITHA TUMMANAPALLI                                 sthfp@mail.umkc.edu                                
 
-GANI                                                     
+GANI                                                  gmsc8c@mail.umkc.edu   
 
 AKHILA ATLURI                                         vagq2@mail.umkc.edu
 
-NAVYA RAMYA SIREESHA
+NAVYA RAMYA SIREESHA                                  np7yd@mail.umkc.edu
 
 CONTENTS:
 
