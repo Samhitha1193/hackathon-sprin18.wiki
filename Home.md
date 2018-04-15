@@ -62,7 +62,7 @@ PREDICTIONS:Distributing the data on different servers so that load balancing is
 When multiple users work on same method,there is possibility of radio jamming.
 Hence appropriate measures should be taken.
 
-                                          VISUALIZATION 3 - RECORDS/RESPONSE
+                                        VISUALIZATION 3 - RECORDS/RESPONSE
 
 ![](https://github.com/Samhitha1193/hackathon-sprin18/blob/master/documentation/Screen%20Shot%202018-04-14%20at%206.58.21%20PM.png)
 
@@ -71,9 +71,16 @@ There will be more no. of errors  for a given record.So efficiency, and stabilit
 
 PREDICTIONS:
 
-                               VISUALIZATION 4 -
+                            VISUALIZATION 4 - REQUESTS PER DAY IN JULY 1995
 ![](https://github.com/Samhitha1193/hackathon-sprin18/blob/master/documentation/Screen%20Shot%202018-04-14%20at%209.46.14%20PM.png)
 
-                               VISUALIZATION 5 -
+ANALYSIS:
+PREDICTIONS:
+
+                            VISUALIZATION 5 - URLS FOR RESPONSE 500
 ![](https://github.com/Samhitha1193/hackathon-sprin18/blob/master/documentation/Screen%20Shot%202018-04-15%20at%205.37.12%20PM.png)
+
+ANALYSIS:
+PREDICTIONS:
+
 
