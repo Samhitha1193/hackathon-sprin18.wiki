@@ -1,29 +1,29 @@
 Welcome to the hackathon-sprin18 wiki!
 
 
-NAMES                                                   UMKC MAIL
+## NAMES                                                   UMKC MAIL
 
-SAMHITHA TUMMANAPALLI                                 sthfp@mail.umkc.edu                                
+### SAMHITHA TUMMANAPALLI                                 sthfp@mail.umkc.edu                                
 
-GANI                                                  gmsc8c@mail.umkc.edu   
+### GANI                                                  gmsc8c@mail.umkc.edu   
 
-AKHILA ATLURI                                         vagq2@mail.umkc.edu
+### AKHILA ATLURI                                         vagq2@mail.umkc.edu
 
-NAVYA RAMYA SIREESHA                                  np7yd@mail.umkc.edu
+### NAVYA RAMYA SIREESHA                                  np7yd@mail.umkc.edu
 
-CONTENTS:
+## CONTENTS:
 
-OBJECTIVE
+* OBJECTIVE
 
-INTRODUCTION
+* INTRODUCTION
 
-TOOLS USED
+* TOOLS USED
 
-INTRODUCTION TO  TABLEAU
+* INTRODUCTION TO  TABLEAU
 
-ANALYSIS AND PREDICTIONS
+* ANALYSIS AND PREDICTIONS
 
-CONCLUSION
+* CONCLUSION
 
                                            OBJECTIVE
 
