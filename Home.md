@@ -1,7 +1,7 @@
-Welcome to the hackathon-sprin18 wiki!
+Welcome to the hackathon-spring18 wiki!
 
 
-## NAMES                                                   UMKC MAIL
+## TEAM PIKACHU
 
 ### SAMHITHA TUMMANAPALLI                                 sthfp@mail.umkc.edu                                
 
