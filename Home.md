@@ -35,13 +35,15 @@ We can use tools like webalizer to analyze them conveniently.
 
                                            TOOLS USED
 
+TABLEAU
+
 
                                       INTRODUCTION TO TABLEAU
 Tableau Software is an American computer software company headquartered in Seattle, WA, USA. It generates interactive data visualization products which focused on BI.By using tableau we can generate graphs which represents the data of the particular system.
 
                                        ANALYSIS AND PREDICTIONS
 
-                                         URL/RECORDS
+                                     VISUALIZATION 1 - URL/RECORDS
 
 ![](https://github.com/Samhitha1193/hackathon-sprin18/blob/master/documentation/Screen%20Shot%202018-04-14%20at%205.12.04%20PM.png)
 
@@ -49,7 +51,7 @@ ANALYSIS : As the number of record increases,load also increases.Therefore pager
 
 PREDICTION:More chance of system  getting hanged while accessing the URL /images/NASA-logosmall.gif.Hence more security concerns.  
 
-                                         TIME/METHOD
+                                        VISUALIZATION 2 - TIME/METHOD
 
 ![](https://github.com/Samhitha1193/hackathon-sprin18/blob/master/documentation/Screen%20Shot%202018-04-14%20at%205.33.41%20PM.png)
 
@@ -60,7 +62,7 @@ PREDICTIONS:Distributing the data on different servers so that load balancing is
 When multiple users work on same method,there is possibility of radio jamming.
 Hence appropriate measures should be taken.
 
-                                              RECORDS/RESPONSE
+                                          VISUALIZATION 3 - RECORDS/RESPONSE
 
 ![](https://github.com/Samhitha1193/hackathon-sprin18/blob/master/documentation/Screen%20Shot%202018-04-14%20at%206.58.21%20PM.png)
 
@@ -69,8 +71,9 @@ There will be more no. of errors  for a given record.So efficiency, and stabilit
 
 PREDICTIONS:
 
-
+                               VISUALIZATION 4 -
 ![](https://github.com/Samhitha1193/hackathon-sprin18/blob/master/documentation/Screen%20Shot%202018-04-14%20at%209.46.14%20PM.png)
 
+                               VISUALIZATION 5 -
 ![](https://github.com/Samhitha1193/hackathon-sprin18/blob/master/documentation/Screen%20Shot%202018-04-15%20at%205.37.12%20PM.png)
 
