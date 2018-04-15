@@ -29,7 +29,9 @@ Welcome to the hackathon-spring18 wiki!
 
 To develop interesting analysis and interpretations by developing the visualizations using analytical tool
 for the NASA dataset given. 
-                                         INTRODUCTION
+                                         
+                                          INTRODUCTION
+
 Request logs area record of the requests that the server has processed.
 There is only entry per request received,and commonly in the standard NCSA format.
 We can use tools like webalizer to analyze them conveniently.
