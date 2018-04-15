@@ -27,8 +27,7 @@ Welcome to the hackathon-spring18 wiki!
 
                                            OBJECTIVE
 
-To develop interesting analysis and interpretations by developing the visualizations using analytical tool
-for the NASA dataset given. 
+To develop interesting analysis, interpretations and predictions by developing the visualizations using any analytical tool for the NASA dataset given. Request logs from NASA which has details like Request from IP, time, HTTP method, URl, response, time to complete the request are provided.
                                          
                                           INTRODUCTION
 
