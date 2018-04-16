@@ -104,6 +104,7 @@ ANALYSIS: Weekends(sat,sun) are on: (1,2), (8,9), (15,16),(22,23) . The number 
 PREDICTIONS: So we can predict that in future also, the load will be high on weekdays and low on weekends.
  Number of records with status code 500:The total number of requests for which we received status code 500 is 65. 
 The count of this particular URL "PASTE URL HERE"  is 53. So there might be some problem in the logic of this API. So if we start bug fixing, then this API mist be fixed on priority.
+
 Published URL : https://public.tableau.com/profile/akhila2708#!/vizhome/hackathon-gani/RequestsdayforJuly1995?publish=yes
 
                             VISUALIZATION 5 - URLS FOR RESPONSE 500
