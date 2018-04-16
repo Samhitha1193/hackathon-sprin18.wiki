@@ -5,7 +5,7 @@ Welcome to the hackathon-spring18 wiki!
 
 ### SAMHITHA TUMMANAPALLI                                 sthfp@mail.umkc.edu                                
 
-### GANI                                                  gmsc8c@mail.umkc.edu   
+### MD USMAN GANI SYED                                                gmsc8c@mail.umkc.edu   
 
 ### AKHILA ATLURI                                         vagq2@mail.umkc.edu
 
