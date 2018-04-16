@@ -120,6 +120,7 @@ Published URL : https://public.tableau.com/profile/akhila2708#!/vizhome/hackatho
 
 ![](https://github.com/Samhitha1193/hackathon-sprin18/blob/master/documentation/Screen%20Shot%202018-04-15%20at%206.46.50%20PM.png)
 
+                          
 ANALYSIS: The number of bytes for getting the data by the user are more when compared to remaining methods like post,head.
 User does’t use the post method in this scenario
 
@@ -128,3 +129,18 @@ Hence there will be a mpact on CPU usage time and application time.
 Memory shortage and leaks leads to instability.So we need to optimize garbage collection. 
 
 Published URL : https://public.tableau.com/profile/akhila2708#!/vizhome/hackathon-bytesmethod/BytesMethod?publish=yes
+
+
+
+                VISUALIZATION 7 - URL'S/min(bytes),min(time),min(records),min(response)
+
+![](https://github.com/Samhitha1193/hackathon-sprin18/blob/master/documentation/sheet2.JPG)
+
+ANALYSIS: This graph clearly shows the minimum(bytes),minimum(time),minimum(records) and minimum(responses) used by the url's.
+The total number of url's is 31060.
+The min number of bytes used by the url's is 0.
+The min time taken by the url's is 80,905 ms.
+The min no of responses is 200.
+The minimum no of records used by url's is 1.
+
+Published Url:
