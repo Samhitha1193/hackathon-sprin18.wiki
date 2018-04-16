@@ -91,7 +91,8 @@ Published URL : https://public.tableau.com/profile/akhila2708#!/vizhome/akhilaha
 ANALYSIS:As the no. of responses for given records increases,error rate increases.
 There will be more no. of errors  for a given record.So efficiency, and stability decreases.
 
-PREDICTIONS:
+PREDICTIONS: As the error rate increases ,there is a chance of instability of the system.
+As the error rate increases,data rate also increases.So chance of noise and disturbances may occur
 
 Published URL : https://public.tableau.com/profile/akhila2708#!/vizhome/hackathon-gani/RequestsdayforJuly1995?publish=yes
 
@@ -99,6 +100,7 @@ Published URL : https://public.tableau.com/profile/akhila2708#!/vizhome/hackatho
 ![](https://github.com/Samhitha1193/hackathon-sprin18/blob/master/documentation/Screen%20Shot%202018-04-14%20at%209.46.14%20PM.png)
 
 ANALYSIS: Weekends(sat,sun) are on: (1,2), (8,9), (15,16),(22,23) . The number of requests/day on weekends is approximately half the number of requests/day on weekdays. So the load is less on weekends and it increases on weekdays.
+
 PREDICTIONS: So we can predict that in future also, the load will be high on weekdays and low on weekends.
  Number of records with status code 500:The total number of requests for which we received status code 500 is 65. 
 The count of this particular URL "PASTE URL HERE"  is 53. So there might be some problem in the logic of this API. So if we start bug fixing, then this API mist be fixed on priority.
@@ -107,14 +109,21 @@ Published URL : https://public.tableau.com/profile/akhila2708#!/vizhome/hackatho
                             VISUALIZATION 5 - URLS FOR RESPONSE 500
 ![](https://github.com/Samhitha1193/hackathon-sprin18/blob/master/documentation/Screen%20Shot%202018-04-15%20at%205.37.12%20PM.png)
 
-ANALYSIS:
-PREDICTIONS:
+ANALYSIS: Number of records with status code 500:The total number of requests for which we received status code 500 is 65. 
+
+PREDICTIONS: The count of this particular URL "PASTE URL HERE"  is 53. So there might be some problem in the logic of this API. So if we start bug fixing, then this API mist be fixed on priority
+
 Published URL : https://public.tableau.com/profile/akhila2708#!/vizhome/hackathon-gani2/URLSforresponse500?publish=yes
 
                            VISUALIZATION 6 - BYTES/METHOD
 
 ![](https://github.com/Samhitha1193/hackathon-sprin18/blob/master/documentation/Screen%20Shot%202018-04-15%20at%206.46.50%20PM.png)
 
-ANALYSIS:
-PREDICTIONS:
+ANALYSIS: The number of bytes for getting the data by the user are more when compared to remaining methods like post,head.
+User does’t use the post method in this scenario
+
+PREDICTIONS: As more no.of bytes are used for post method,there will be more memory used for processing the data.
+Hence there will be a mpact on CPU usage time and application time.
+Memory shortage and leaks leads to instability.So we need to optimize garbage collection. 
+
 Published URL : https://public.tableau.com/profile/akhila2708#!/vizhome/hackathon-bytesmethod/BytesMethod?publish=yes
