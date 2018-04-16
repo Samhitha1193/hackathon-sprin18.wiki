@@ -5,11 +5,11 @@ Welcome to the hackathon-spring18 wiki!
 
 ### SAMHITHA TUMMANAPALLI                                 sthfp@mail.umkc.edu                                
 
-### MD USMAN GANI SYED                                                gmsc8c@mail.umkc.edu   
+### MD USMAN GANI SYED                                    gmsc8c@mail.umkc.edu   
 
 ### AKHILA ATLURI                                         vagq2@mail.umkc.edu
 
-### NAVYA RAMYA SIREESHA                                  np7yd@mail.umkc.edu
+### NAVYA RAMYA SIRISHA                                  np7yd@mail.umkc.edu
 
 ## CONTENTS:
 
@@ -137,10 +137,10 @@ Published URL : https://public.tableau.com/profile/akhila2708#!/vizhome/hackatho
 ![](https://github.com/Samhitha1193/hackathon-sprin18/blob/master/documentation/sheet2.JPG)
 
 ANALYSIS: This graph clearly shows the minimum(bytes),minimum(time),minimum(records) and minimum(responses) used by the url's.
-The total number of url's is 31060.
-The min number of bytes used by the url's is 0.
-The min time taken by the url's is 80,905 ms.
-The min no of responses is 200.
-The minimum no of records used by url's is 1.
+* The total number of url's is 31060.
+* The min number of bytes used by the url's is 0.
+* The min time taken by the url's is 80,905 ms.
+* The min no of responses is 200.
+* The minimum no of records used by url's is 1.
 
 Published Url: https://public.tableau.com/profile/navya7673#!/vizhome/hackathon_11/Sheet1?publish=yes
