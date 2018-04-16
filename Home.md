@@ -74,7 +74,7 @@ So we can predict that, in future also, the load will be high on weekdays and l
 
 Published URL : https://public.tableau.com/profile/akhila2708#!/vizhome/akhilahackathon1/urlrecords?publish=yes
 
-                                        VISUALIZATION 2 -Requests Count Per URL with Response StatusCode 500
+                               VISUALIZATION 2 -Requests Count Per URL with Response StatusCode 500
 
 ![](https://github.com/Samhitha1193/hackathon-sprin18/blob/master/documentation/Screen%20Shot%202018-04-15%20at%205.37.12%20PM.png)
 
