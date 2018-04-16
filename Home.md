@@ -50,8 +50,13 @@ Tableau Software is an American computer software company headquartered in Seatt
 * Select the dataset need to be used. Here we're using the text file which was converted from the tsv file given.
 * Open Tableau Desktop
 * Click on Connect -> text file and select the text file for which you want to develop the visualization.
+![](https://github.com/Samhitha1193/hackathon-sprin18/blob/master/documentation/Screen%20Shot%202018-04-15%20at%206.57.46%20PM.png)
 * Tableau connects to the dataset and creates a preview
+![](https://github.com/Samhitha1193/hackathon-sprin18/blob/master/documentation/Screen%20Shot%202018-04-15%20at%206.58.14%20PM.png)
 * Click on the Go to Worksheet on the bottom left to create the graphs needed.
+* The graphs are easy to create by dragging and dropping the fields on the canvas. More information can be added by dragging the additional fields. We can edit the graphs like changing colour and fonts by using the colour under Marks column in the sheet.
+* Once the graph is generated, we can publish our graphs on Tableau public so that it is visible to everyone.
+![](https://github.com/Samhitha1193/hackathon-sprin18/blob/master/documentation/WhatsApp%20Image%202018-04-15%20at%206.07.27%20PM.jpeg)
 
 
                                        ANALYSIS AND PREDICTIONS
