@@ -124,8 +124,9 @@ Published URL : https://public.tableau.com/profile/akhila2708#!/vizhome/hackatho
 
                            VISUALIZATION 6 -Bytes Per Method
 
-https://github.com/Samhitha1193/hackathon-sprin18/blob/master/documentation/Screen%20Shot%202018-04-15%20at%206.46.50%20PM.png
-                          
+![](https://github.com/Samhitha1193/hackathon-sprin18/blob/master/documentation/Screen%20Shot%202018-04-15%20at%206.46.50%20PM.png)
+
+
 ANALYSIS: The number of bytes for getting the data by the user are more when compared to remaining methods like post,head.
 User does’t use the post method in this scenario
 
